@@ -63,16 +63,3 @@ docker-compose down
    ```
 
 ---
-
-## 📄 Documentación en Formato Word
-
-Se ha generado una documentación completa y formateada con el diseño corporativo del proyecto en la raíz del repositorio:
-- [Documentacion_Portal_Comunitario.docx](./Documentacion_Portal_Comunitario.docx) *(Ignorado en Git por seguridad y control de peso de archivos).*
-
----
-
-## 🤝 Contribución
-
-1. Crea una rama para tu feature: `git checkout -b feature/nueva-funcionalidad`
-2. Realiza tus cambios y haz commit: `git commit -m 'Añade nueva funcionalidad'`
-3. Envía los cambios a la rama remota: `git push origin feature/nueva-funcionalidad`
