@@ -1,0 +1,18 @@
+# Claves privadas SSH y credenciales
+*.pem
+
+# Documentos de Word y LibreOffice
+*.docx
+*.pdf
+
+# Entornos virtuales de Python y caché
+*env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Archivos de prueba temporales
+test_page*
+final_page*
+*.log

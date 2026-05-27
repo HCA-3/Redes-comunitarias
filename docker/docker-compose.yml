@@ -1,0 +1,9 @@
+services:
+  portal:
+    image: nginx:latest
+    container_name: portal_comunitario
+    ports:
+      - "80:80"
+    volumes:
+      - ../portal:/usr/share/nginx/html
+    restart: always

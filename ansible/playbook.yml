@@ -1,0 +1,32 @@
+- name: Desplegar portal comunitario
+  hosts: aws
+  become: yes
+
+  tasks:
+    - name: Instalar Docker
+      apt:
+        name: docker.io
+        state: present
+        update_cache: yes
+
+    - name: Iniciar Docker
+      service:
+        name: docker
+        state: started
+        enabled: yes
+
+    - name: Crear carpeta portal
+      file:
+        path: /home/ubuntu/portal
+        state: directory
+
+    - name: Copiar archivos del portal
+      copy:
+        src: ../portal/
+        dest: /home/ubuntu/portal/
+
+    - name: Detener contenedor anterior
+      shell: docker rm -f portal_comunitario || true
+
+    - name: Ejecutar contenedor nginx
+      shell: docker run -d -p 80:80 -v /home/ubuntu/portal:/usr/share/nginx/html --name portal_comunitario nginx
